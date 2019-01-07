@@ -27,8 +27,21 @@ It is known in advance when an agreement process should start for each layer. On
 
 **Safe Value Proof** - a proof made by a participant to ensure that a set S satisfies validity 1 and validity 2 in respect to a specific round k. An SVP also includes a certificate with which we can ensure consistency.
 
+## Flow Charts
+
+### Message Validation
+Depicts the flow of message validation. The round's flow charts will reference it for message validation.
 ![Message Validation](https://raw.githubusercontent.com/spacemeshos/protocol/hare/hare/svg/msg_validation.svg?sanitize=true)
+
+### Round 1
 ![Round 1](https://raw.githubusercontent.com/spacemeshos/protocol/hare/hare/svg/round1.svg?sanitize=true)
+
+### Round 2
 ![Round 2](https://raw.githubusercontent.com/spacemeshos/protocol/hare/hare/svg/round2.svg?sanitize=true)
+
+### Round 3
 ![Round 3](https://raw.githubusercontent.com/spacemeshos/protocol/hare/hare/svg/round3.svg?sanitize=true)
+
+### Round 4
 ![Round 4](https://raw.githubusercontent.com/spacemeshos/protocol/hare/hare/svg/round4.svg?sanitize=true)
+
